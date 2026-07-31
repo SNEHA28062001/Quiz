@@ -1,0 +1,158 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* QUIZ BOX */
+
+.quiz-box{
+    width:600px;
+    background:#1e293b;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+/* TOP BAR*/
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+#questionNo{
+    color:#fff;
+    font-size:22px;
+    font-weight:600;
+}
+
+.timer{
+    background:#111827;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:30px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.score{
+    color:#fff;
+    font-size:22px;
+    font-weight:600;
+}
+
+/*QUESTION*/
+
+#question{
+    color:#fff;
+    font-size:36px;
+    line-height:50px;
+    margin-bottom:35px;
+}
+
+/*ANSWERS */
+
+#answers{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+#answers button{
+    background:#111827;
+    color:#fff;
+    border:none;
+    border-radius:35px;
+    padding:18px;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#answers button:hover{
+    background:#facc15;
+    color:#000;
+    transform:translateY(-2px);
+}
+
+#answers button:disabled{
+    cursor:not-allowed;
+}
+
+/*Correct / Wrong Colors */
+
+.correct{
+    background:#22c55e !important;
+    color:#fff !important;
+}
+
+.wrong{
+    background:#ef4444 !important;
+    color:#fff !important;
+}
+
+/* RESULT BOX*/
+
+.result{
+    width:500px;
+    background:#1e293b;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    color:#fff;
+    box-shadow:0 15px 40px rgba(0,0,0,.5);
+}
+
+.result h1{
+    color:#facc15;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.result h2{
+    margin:20px 0;
+    font-size:30px;
+}
+
+.best-result{
+    color:#facc15;
+    font-size:26px;
+    margin-bottom:25px;
+}
+
+.result button{
+    width:220px;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#facc15;
+    color:#000;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.result button:hover{
+    background:#f59e0b;
+    transform:scale(1.05);
+}
+
+/*HIDE */
+
+.hide{
+    display:none;
+}

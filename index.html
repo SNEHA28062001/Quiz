@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Quiz Box -->
+
+    <div class="quiz-box">
+
+        <div class="top">
+
+            <div id="questionNo">
+                Q 1 / 10
+            </div>
+
+            <div class="timer">
+                ⏱ <span id="time">15</span>
+            </div>
+
+            <div class="score">
+                Score :
+                <span id="score">0</span>
+            </div>
+
+        </div>
+
+        <h2 id="question"></h2>
+
+        <div id="answers"></div>
+
+    </div>
+
+    <!-- Result -->
+
+    <div class="result hide">
+
+        <h1>🎉 Quiz Complete!</h1>
+
+        <h2 id="finalScore"></h2>
+
+        <h3 class="best-result">
+            🏆 Best Score :
+            <span id="resultBest">0</span>
+        </h3>
+
+        <button onclick="restartQuiz()">
+            Play Again
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
